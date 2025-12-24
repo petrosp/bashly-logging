@@ -3,12 +3,12 @@
 # It provides two simple user input helpers:
 #   - ask.sh    → wait for a single keypress
 #   - prompt.sh → wait for full line input (Enter)
-prompts:
-  help: Add functions for prompting the user for answers to the lib directory.
+logger:
+  help: Add functions for logging management
   files:
-    - source: "prompts/prompt.sh"
-      target: "%{user_lib_dir}/prompt.%{user_ext}"
-    - source: "prompts/ask.sh"
-      target: "%{user_lib_dir}/ask.%{user_ext}"
+    - source: "logger/logging.sh"
+      target: "%{user_lib_dir}/logging.%{user_ext}"
+    - source: "logger/die.sh"
+      target: "%{user_lib_dir}/die.%{user_ext}"
 
 ## ... add more libraries below ...
